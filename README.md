@@ -11,6 +11,19 @@
 
 ![Reconnaissance ORB](images/reconnaissance-orb.jpg)
 
+## Suivi d'un objet rouge
+
+Programme Python qui suit un objet rouge avec une webcam et affiche l'ordre qu'un futur mini robot devra exécuter : tourner à gauche, tourner à droite, aller tout droit ou chercher la cible.
+
+![Suivi ROUGE](images/suivi-rouge.jpg)
+
+### Vidéo de démonstration
+
+https://github.com/user-attachments/assets/2797d278-fb79-4990-b75b-05caf93bc510
+
+Prochaine étape : transmettre ces ordres à un microcontrôleur, qui pilotera les moteurs en PWM.
+
+
 ## Lancer un script
 
 ```
