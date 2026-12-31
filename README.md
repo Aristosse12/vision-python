@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/e18f68ad-810f-4e00-aa70-cc4a14ccd62a
+
 # Vision par ordinateur avec Python
 
 | Script | Rôle |
@@ -19,7 +23,7 @@ Programme Python qui suit un objet rouge avec une webcam et affiche l'ordre qu'u
 
 ### Vidéo de démonstration
 
-[Vidéo du test](images/trackeur.mp4)
+https://github.com/user-attachments/assets/2797d278-fb79-4990-b75b-05caf93bc510
 
 Prochaine étape : transmettre ces ordres à un microcontrôleur, qui pilotera les moteurs en PWM.
 
