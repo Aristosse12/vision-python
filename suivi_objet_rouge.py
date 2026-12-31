@@ -8,6 +8,8 @@ while True :
     if not ret :
         break
 
+    frame = cv2.flip(frame, 1)
+    
     hauteur, largeur, _ = frame.shape # recuperer les donnees de la cam
     centre_x = largeur // 2 # calculer le centre de l'image 
 
