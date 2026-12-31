@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/e18f68ad-810f-4e00-aa70-cc4a14ccd62a
-
 # Vision par ordinateur avec Python
 
 | Script | Rôle |
