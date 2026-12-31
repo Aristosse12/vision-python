@@ -11,6 +11,8 @@
 
 ![Reconnaissance ORB](images/reconnaissance-orb.jpg)
 
+![Suivi ROUGE](images/suivi-rouge.jpg)
+
 ## Lancer un script
 
 ```
